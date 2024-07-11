@@ -878,7 +878,7 @@
     }
     ```
     
-- attribute 순서는 ****유사한 성격의 `attribute`을 묶어 작성한다. 다른 성격의 `attribute`와는 개행으로 구분한다.
+- attribute 순서는 유사한 성격의 `attribute`을 묶어 작성한다. 다른 성격의 `attribute`와는 개행으로 구분한다.
     
     
     | 순서 | 성격 | 대표 attribute |
