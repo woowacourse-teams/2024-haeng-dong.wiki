@@ -16,5 +16,5 @@
 |  ![토다리](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/acc6b462-4675-4789-85a7-4c37851e8980)  |    ![쿠키](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/9977fcef-baaf-43fb-aaf7-8907d7ce4580)|   ![소하](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/02ffca7f-ebc0-424e-b1fa-39616cea0e23) |  ![웨디](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/4a927d14-6506-4b9b-9898-04c3160a2191)  |  ![이상](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/4745712b-4e32-4644-bf70-a2ba7df922ba)  |   ![백호](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/189b7d2e-ab17-4f87-8609-577b66a6fcc1) |  ![망쵸](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/6b09eaed-c06d-44e7-b00a-5ac8ad7d826e)  |   ![감자](https://github.com/woowacourse-teams/2024-haeng-dong/assets/77609591/6cbbdf28-1b50-427d-9644-617137820782) |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | **FE** | **FE** | **FE** | **FE** | **BE** | **BE** | **BE** | **BE** |
-|토다리| 쿠키 | 소하 | 웨디 | 이상 | 백호 | 망쵸 | 감자 |
+|토다리| 쿠키 | [소하](https://github.com/soi-ha) | 웨디 | 이상 | 백호 | 망쵸 | 감자 |
 
