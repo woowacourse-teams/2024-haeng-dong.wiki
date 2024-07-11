@@ -1,72 +1,23 @@
-# **Wiki Sidebar**
+# **👑 행동대장**
 
 ---
 
-## **🏠 Home**
-- [Overview](Home)
-- [Getting Started](Getting-Started)
-- [Installation](Installation)
+## **📁 공통 내부 문서**
+- [📢 행동강령](Home)
+- [📖 유저 시나리오](Getting-Started)
+- [💼 기능 명세서](Installation)
+- [🔖 API 명세서]()
 
 ---
 
-## **📚 Documentation**
-- [API Reference](API-Reference)
-- [User Guide](User-Guide)
-- [FAQs](FAQs)
-- [Troubleshooting](Troubleshooting)
-  
----
-
-## **⚙️ Configuration**
-- [Basic Configuration](Basic-Configuration)
-- [Advanced Configuration](Advanced-Configuration)
-- [Environment Variables](Environment-Variables)
+## **🖥️ Frontend**
+- [개발 문서](Basic-Configuration)
 
 ---
 
-## **🚀 Features**
-- [Feature 1](Feature-1)
-- [Feature 2](Feature-2)
-- [Feature 3](Feature-3)
-- [Upcoming Features](Upcoming-Features)
+## **⌨️ Backend**
+- [개발 문서](Feature-1)
 
 ---
 
-## **🛠️ Development**
-- [Contribution Guide](Contribution-Guide)
-- [Branching Model](Branching-Model)
-- [Code of Conduct](Code-of-Conduct)
-
----
-
-## **📈 Project Management**
-- [Roadmap](Roadmap)
-- [Milestones](Milestones)
-- [Issues](https://github.com/your-repo/issues)
-- [Pull Requests](https://github.com/your-repo/pulls)
-
----
-
-## **👥 Community**
-- [Forum](https://community.your-project.com)
-- [Slack](https://your-project.slack.com)
-- [Twitter](https://twitter.com/your-project)
-- [Meetups](Meetups)
-
----
-
-## **📄 Legal**
-- [License](License)
-- [Terms of Service](Terms-of-Service)
-- [Privacy Policy](Privacy-Policy)
-
----
-
-## **🔗 External Resources**
-- [Official Website](https://www.your-project.com)
-- [Blog](https://blog.your-project.com)
-- [GitHub Repository](https://github.com/your-repo)
-
----
-
-*Last Updated: YYYY-MM-DD*
+*Last Updated: 2024-07-11*
