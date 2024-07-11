@@ -10,7 +10,7 @@
 
 
 ## **🖥️ Frontend**
-- [개발 문서](Basic-Configuration)
+- [개발 문서](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
 
 
