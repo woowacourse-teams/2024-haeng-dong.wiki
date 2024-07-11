@@ -15,7 +15,7 @@
 
 
 ## **⌨️ Backend**
-- [개발 문서]([BE] 기술 스택)
+- [개발 문서](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%5BBE%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
 
 
