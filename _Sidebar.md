@@ -7,16 +7,16 @@
 - [💼 기능 명세서](https://pakxe.notion.site/53a91e29eeda48ea995021ebb69b8c05?pvs=4)
 - [🔖 API 명세서]()
 
----
+
 
 ## **🖥️ Frontend**
 - [개발 문서](Basic-Configuration)
 
----
+
 
 ## **⌨️ Backend**
 - [개발 문서]([BE] 기술 스택)
 
----
+
 
 *Last Updated: 2024-07-11*
