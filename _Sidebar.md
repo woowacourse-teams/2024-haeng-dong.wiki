@@ -5,7 +5,7 @@
 ## **📁 공통 내부 문서**
 - [📢 행동강령](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%ED%96%89%EB%8F%99%EB%8C%80%EC%9E%A5-%ED%96%89%EB%8F%99%EA%B0%95%EB%A0%B9)
 - [📖 유저 시나리오](Getting-Started)
-- [💼 기능 명세서](Installation)
+- [💼 기능 명세서](https://pakxe.notion.site/53a91e29eeda48ea995021ebb69b8c05?pvs=4)
 - [🔖 API 명세서]()
 
 ---
