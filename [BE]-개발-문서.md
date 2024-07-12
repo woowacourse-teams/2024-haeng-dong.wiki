@@ -73,12 +73,10 @@
 
 - 120이 넘어가는 경우 다음과 같이 개행
 ```java
-public boolean sendMail(
-        String fromEmail,
-        String toEmail,
-        String subject,
-        String content
-) {
+public boolean sendMail(String fromEmail,
+                        String toEmail,
+                        String subject,
+                        String content) {
   ...
 }
 ```
