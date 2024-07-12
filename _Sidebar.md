@@ -6,6 +6,7 @@
 - [📖 유저 시나리오](https://pakxe.notion.site/518dbd62e1ed426f8ab85b6180aa494e?pvs=4)
 - [💼 기능 명세서](https://pakxe.notion.site/53a91e29eeda48ea995021ebb69b8c05?pvs=4)
 - [🔖 API 명세서](https://pakxe.notion.site/API-43f7dedbc458492c83aefcc30fb91410?pvs=4)
+- [📄 commit 컨벤션](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98#-commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 
 
