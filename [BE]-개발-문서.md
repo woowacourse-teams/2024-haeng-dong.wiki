@@ -52,6 +52,11 @@
 ### 클래스
 
 - 클래스 첫 줄 개행
+- 클래스 마지막에 개행 X
+
+### 정적 팩토리 메서드
+
+- 파라미터 개수 상관 없이 `of()` 네이밍 사용
 
 ### 엔티티
 
@@ -61,10 +66,12 @@
 ### DTO와 VO
 
 - DTO는 `record`로 정의
+  - Controller DTO는 validation 있는 경우 필드 간 개행
 - VO는 `class`로 정의
 
 ### 메서드 파라미터 개행
 
+- 120이 넘어가는 경우 다음과 같이 개행
 ```java
 public boolean sendMail(
         String fromEmail,
