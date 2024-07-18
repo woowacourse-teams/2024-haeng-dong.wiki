@@ -901,6 +901,7 @@
 | ./src/components | @components |
 | ./src/constants | @constatns |
 | ./src/hooks | @hooks |
+| ./src/mocks | @mocks |
 | ./src/pages | @pages |
 | ./src/utils | @utils |
 
@@ -919,6 +920,7 @@
     | 6 | @assets/* |
     | 7 | @utils/* |
     | 8 | @constants/* |
+    | 9 | @mocks/* |
 
 # 3️⃣ 스타일링 라이브러리
 
