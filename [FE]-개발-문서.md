@@ -671,7 +671,7 @@
     
     ```tsx
     // good
-    // TODO (@soha): 내용
+    // TODO: (@soha) 내용
     
     // 작서자 이름: soha, weadie, cookie, todari 
     ```
