@@ -10,6 +10,7 @@
 
 
 
+
 ## **🖥️ Frontend**
 - [개발 문서](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
@@ -17,7 +18,7 @@
 
 ## **⌨️ Backend**
 - [개발 문서](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%5BBE%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
-
+- [인프라](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC)
 
 
 *Last Updated: 2024-07-11*
