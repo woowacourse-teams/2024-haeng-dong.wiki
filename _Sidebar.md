@@ -7,6 +7,7 @@
 - [💼 기능 명세서](https://pakxe.notion.site/53a91e29eeda48ea995021ebb69b8c05?pvs=4)
 - [🔖 API 명세서](https://pakxe.notion.site/API-43f7dedbc458492c83aefcc30fb91410?pvs=4)
 - [📄 Git Convention](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/Git-Convention#-git-convention)
+- [🔨 3차 스프린트 핵심 기능 목록](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/3%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 
 
 
