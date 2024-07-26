@@ -14,7 +14,7 @@
 
 ## **🖥️ Frontend**
 - [개발 문서](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
-
+- [테스트 전략 및 자동화](https://github.com/woowacourse-teams/2024-haeng-dong/wiki/%5BFE%5D-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EC%9E%90%EB%8F%99%ED%99%94)
 
 
 ## **⌨️ Backend**
